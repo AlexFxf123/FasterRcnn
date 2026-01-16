@@ -2,7 +2,7 @@
 import torch
 import torchvision
 from network_files import FasterRCNN, AnchorsGenerator
-from backbone import MobileNetV2, vgg, resnet50
+from backbone import resnet50
 from torchvision.models.feature_extraction import create_feature_extractor
 from torchvision.models.detection import fasterrcnn_resnet50_fpn
 from torchvision.models.detection import fasterrcnn_resnet50_fpn_v2
@@ -29,7 +29,6 @@ model = FasterRCNN(backbone=backbone,
                     box_roi_pool=roi_pooler)
 
 model1 = fasterrcnn_resnet50_fpn(weights=None)
-model1.backbone
 
 model2 = fasterrcnn_resnet50_fpn_v2(weights=None)
 
