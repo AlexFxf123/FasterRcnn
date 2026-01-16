@@ -1,9 +1,11 @@
-*.pth
+__pycache__/
 test_img/
 backbone/
 network_files/
 save_weights/
 train_utils/
+nuScenes3dto2d/
 *.txt
 *.jpg
+*.pth
 
