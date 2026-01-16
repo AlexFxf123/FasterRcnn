@@ -1,0 +1,9 @@
+*.pth
+test_img/
+backbone/
+network_files/
+save_weights/
+train_utils/
+*.txt
+*.jpg
+
